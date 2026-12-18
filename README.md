@@ -7,7 +7,7 @@ Revive-Link lets people in a disaster area, or anyone in danger, send an SOS wit
 Capstone project, Department of Computer Science and Engineering, Dayananda Sagar University, Bengaluru (2025–2026).
 Indian patent application No. **202641020566** (published 6 Mar 2026).
 
-![Hardware prototype](docs/images/hardware.jpg)
+![Hardware prototype](docs/images/Picture%204.jpg)
 
 ---
 
@@ -28,7 +28,7 @@ Indian patent application No. **202641020566** (published 6 Mar 2026).
 
 ## System architecture
 
-![System data flow](docs/images/system_flow.png)
+![System data flow](docs/images/Picture%202.png)
 
 ```
 [Handheld node] --LoRa--> [Handheld node (relay)] --LoRa--> [Base station] --> OLED / serial / dashboard
